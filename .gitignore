@@ -9,3 +9,7 @@ __pycache__
 *.pyzw
 *.pyzwz
 .DS_Store
+
+__MACOSX/
+sp500_stocks.csv
+sp500_index.csv
